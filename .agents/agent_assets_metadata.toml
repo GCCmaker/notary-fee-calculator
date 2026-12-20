@@ -1,0 +1,100 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "XyIJvlLuZiDK-n7MIGdJr"
+uri = "file://artifacts/notary-fee-calculator/launch/feature-graphic.png"
+type = "image"
+title = "Google Play feature graphic"
+description = "1024 × 500 graphic using the Nomads Notary cover branding."
+logical_id = "09c2d663-f435-4201-98d1-b5a0c40c7fe2"
+content_hash = "sha256:ab2184eb158a6ad492bd133ac0add132e95ec5ad7a0bbf47b95118e6a494e65c"
+size = 54466
+mtime_ms = 1796322182709
+storage_uri = "gcs://replit-rams-assets-picard/rams/assets/repl:b13c51e0-3b0c-48c2-8bd5-2dd38f248229/09c2d663-f435-4201-98d1-b5a0c40c7fe2/e6b452c2-a577-45bd-af75-cb1d6a925207"
+storage_version_token = "1796322349887699"
+content_type = "image/png"
+
+[[outputs]]
+id = "E3u9hK6E1QakLY4zZbv0a"
+uri = "file://artifacts/notary-fee-calculator/launch/store-listing.html"
+type = "html"
+title = "Updated store listing materials"
+description = "Listing copy, confirmed contact details, asset inventory and release checks."
+logical_id = "da6936b4-873e-4ebd-bd4b-c593ccd17dae"
+content_hash = "sha256:5a2b402ba5b250710d0b176251ea98c0e5e33998b2594d2e75e796062084404d"
+size = 7249
+mtime_ms = 1796358570830
+storage_uri = "gcs://replit-rams-assets-picard/rams/assets/repl:b13c51e0-3b0c-48c2-8bd5-2dd38f248229/da6936b4-873e-4ebd-bd4b-c593ccd17dae/a53325c2-dbf0-4890-99b6-cf94801c0448"
+storage_version_token = "1796358587857836"
+content_type = "text/html"
+
+[[outputs]]
+id = "dWIseIG4Ahf027h46M3d1"
+uri = "file://artifacts/notary-fee-calculator/launch/privacy-policy-draft.html"
+type = "html"
+title = "Updated privacy policy draft"
+description = "Uses your confirmed publisher, contact and owner-hosted policy URL; retention/deletion details remain for review."
+logical_id = "09815925-6c0c-4109-946b-4408e2d5e0d2"
+content_hash = "sha256:3cab51f8bcf26f421826b286bf53548c0083220b14d427a63466b64a1caced6e"
+size = 8514
+mtime_ms = 1796358570824
+storage_uri = "gcs://replit-rams-assets-picard/rams/assets/repl:b13c51e0-3b0c-48c2-8bd5-2dd38f248229/09815925-6c0c-4109-946b-4408e2d5e0d2/f023602f-155a-446b-9772-522996fef31a"
+storage_version_token = "1796358587337572"
+content_type = "text/html"
+
+[[outputs]]
+id = "V34a8uK1wi32bwVel4RlD"
+uri = "file://artifacts/notary-fee-calculator/launch/data-safety-worksheet.html"
+type = "html"
+title = "Updated Data safety worksheet"
+description = "Official requirements, inspected behavior and unverified production checks."
+logical_id = "f0edb003-3427-4650-bfae-e6e7da331bcc"
+content_hash = "sha256:f55af2c4028808ffb47012e87a97f3728476552e4dd121bd615b64ecfe15b190"
+size = 10362
+mtime_ms = 1796358570829
+storage_uri = "gcs://replit-rams-assets-picard/rams/assets/repl:b13c51e0-3b0c-48c2-8bd5-2dd38f248229/f0edb003-3427-4650-bfae-e6e7da331bcc/7d1808b8-0c6b-46ba-8a8b-eaf9a1d7444b"
+storage_version_token = "1796358588333770"
+content_type = "text/html"
+
+[[outputs]]
+id = "EPU9540u1t8pxiVHDLzSK"
+uri = "file://artifacts/notary-fee-calculator/launch/screenshots/05-about-preview.jpg"
+type = "image"
+title = "About screen with privacy and support"
+description = "Verified browser-preview capture of your publisher details and external links."
+logical_id = "e10bc495-e5df-4cde-b34f-1332166f68db"
+content_hash = "sha256:18b223ba04c6fb46c410b899f861f5b3edc1070e53193ff4832938a6fe81b25f"
+size = 381033
+mtime_ms = 1796358556028
+storage_uri = "gcs://replit-rams-assets-picard/rams/assets/repl:b13c51e0-3b0c-48c2-8bd5-2dd38f248229/e10bc495-e5df-4cde-b34f-1332166f68db/8d667688-60b7-4f79-8ba8-75170bd56ba3"
+storage_version_token = "1796358588914627"
+content_type = "image/jpeg"
+
+[[outputs]]
+id = "WTnOIzMjW1BGu6L_Jk4PY"
+uri = "file://generated-artifacts/notary-v1-report.html"
+type = "html"
+title = "Version 1 cleanup report"
+description = "Every changed file and removal, final dependencies and permissions, verification evidence, and the two remaining resource-removal gaps."
+logical_id = "70e3dee2-f835-4d4b-81f5-a0c8aa257a3a"
+content_hash = "sha256:5d69d7799fb344a04f8d9586774236f9d7a27b5233de7e5ced275cc260b10c2e"
+size = 22169
+mtime_ms = 1796455505680
+storage_uri = "gcs://replit-rams-assets-picard/rams/assets/repl:b13c51e0-3b0c-48c2-8bd5-2dd38f248229/70e3dee2-f835-4d4b-81f5-a0c8aa257a3a/36363f65-0587-40a2-8614-4b3f3dc0dbfc"
+storage_version_token = "1796455546113779"
+content_type = "text/html"
+
+[[outputs]]
+id = "9_P6WKAB4jgS-DK8A_S08"
+uri = "file://generated-artifacts/notary-offline-cover.jpg"
+type = "image"
+title = "Free app cover — small-screen preview"
+description = "375 × 667 preview with the approved compass, Get Started, required links, and Gallivant Core Consulting footer."
+logical_id = "c6f6f29d-8ab6-413d-ac1b-ea89f1497b57"
+content_hash = "sha256:2b42be95c08b1b8532ee6913d0afb1f3be44ece33b4880c896806404086d69ba"
+size = 17320
+mtime_ms = 1796455158352
+storage_uri = "gcs://replit-rams-assets-picard/rams/assets/repl:b13c51e0-3b0c-48c2-8bd5-2dd38f248229/c6f6f29d-8ab6-413d-ac1b-ea89f1497b57/7a72abe4-aab1-42af-b93d-979e95af0f68"
+storage_version_token = "1796455546643412"
+content_type = "image/jpeg"

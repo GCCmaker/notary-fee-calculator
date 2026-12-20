@@ -1,0 +1,2 @@
+- [Version 1 scope](monetization-scope.md) — free offline utility replaces all paid-access plans; no backend or accounts; lead generation remains deferred.
+- [Privacy publication](privacy-publication.md) — policy stays on the owner's site; no added hosting, backend, database, or deployment for launch materials.

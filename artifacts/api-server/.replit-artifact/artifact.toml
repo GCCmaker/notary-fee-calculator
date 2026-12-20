@@ -1,0 +1,7 @@
+kind = "api"
+previewPath = "/api"
+title = "Removed API Server"
+description = "Retired metadata only. The offline Notary app has no API service or routes."
+version = "1.0.0"
+id = "3B4_FFSkEVBkAeYMFRJ2e"
+services = []
